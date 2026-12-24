@@ -41,7 +41,7 @@ const entwickler = {
   handle: "mustafa-z3hir",
   standort: "Istanbul, Türkei",
   rolle: "Full-Stack Entwickler & System- / Automatisierungs-Ingenieur",
-  sprachen: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C"],
+  sprachen: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
   fokus: [
     "Full-Stack Web-Apps (Next.js, React, Node.js, PHP)",
     "KI-Workflows, Multi-LLM-Agenten & Video-Automatisierung",
@@ -61,7 +61,7 @@ const entwickler = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,html,css&perline=13" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
 
 <br /><br />
 
@@ -90,6 +90,9 @@ const entwickler = {
 | **[portpulse-go](https://github.com/mustafa-z3hir/portpulse-go)** | `Go` `Networking` `DevOps` | Paralleler TCP-Port-Scanner und HTTP-Latenz-/Health-Monitor mit JSON-Ausgabe. |
 | **[netwatch-cpp](https://github.com/mustafa-z3hir/netwatch-cpp)** | `C++17` `CMake` `Security` | Nginx/Apache-Access-Log-Analyzer zur Erkennung von Traffic-Spitzen und 4xx/5xx-Anomalien. |
 | **[jsonfmt-c](https://github.com/mustafa-z3hir/jsonfmt-c)** | `C11` `Makefile` `CLI` | Abhängigkeitsfreier C11-Streaming-JSON-Formatter, Minifier und Validator. |
+| **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Abhängigkeitsfreier Ruby-Cron-Parser und Zeitplan-Vorschau-CLI. |
+| **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Passwort-Entropie-Prüfer und `SecureRandom`-Passphrasen-Generator. |
+| **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Leichtgewichtige Dart-Bibliothek & CLI für Unicode-URL-Slugs. |
 
 ---
 
