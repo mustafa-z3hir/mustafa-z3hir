@@ -41,7 +41,7 @@ const desarrollador = {
   usuario: "mustafa-z3hir",
   ubicacion: "Estambul, Turquía",
   rol: "Desarrollador Full-Stack y Sistemas / Automatización",
-  lenguajes: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C"],
+  lenguajes: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
   enfoque: [
     "Aplicaciones Web Full-Stack (Next.js, React, Node.js, PHP)",
     "Flujos de IA, Agentes Multi-LLM y Automatización de Video",
@@ -61,7 +61,7 @@ const desarrollador = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,html,css&perline=13" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
 
 <br /><br />
 
@@ -90,6 +90,9 @@ const desarrollador = {
 | **[portpulse-go](https://github.com/mustafa-z3hir/portpulse-go)** | `Go` `Networking` `DevOps` | Escáner concurrente de puertos TCP y monitor de latencia HTTP con salida JSON. |
 | **[netwatch-cpp](https://github.com/mustafa-z3hir/netwatch-cpp)** | `C++17` `CMake` `Security` | Analizador de logs Nginx/Apache en C++17 para detectar anomalías y picos 4xx/5xx. |
 | **[jsonfmt-c](https://github.com/mustafa-z3hir/jsonfmt-c)** | `C11` `Makefile` `CLI` | Formateador, minificador y validador JSON en C11 sin dependencias externas. |
+| **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Analizador de expresiones cron y vista previa de horarios en Ruby sin dependencias. |
+| **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Auditor de entropía de contraseñas y generador `SecureRandom` en Java. |
+| **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Librería y CLI ligera en Dart para slugs URL Unicode y SEO. |
 
 ---
 
