@@ -46,7 +46,7 @@ const developer = {
   handle: "mustafa-z3hir",
   location: "Istanbul, Turkey",
   role: "Full-Stack Developer & Systems / Automation Builder",
-  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C"],
+  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
   focus: [
     "Full-Stack Web Apps (Next.js, React, Node.js, PHP)",
     "AI Workflows, Multi-LLM Agents & Video Automation",
@@ -70,7 +70,7 @@ const developer = {
 
 **Languages**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,html,css&perline=13" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
 
 <br /><br />
 
@@ -117,6 +117,9 @@ const developer = {
 | **[portpulse-go](https://github.com/mustafa-z3hir/portpulse-go)** | `Go` `Networking` `DevOps` | Concurrent TCP port scanner and HTTP endpoint latency/health monitor with JSON output. |
 | **[netwatch-cpp](https://github.com/mustafa-z3hir/netwatch-cpp)** | `C++17` `CMake` `Security` | Cross-platform Nginx/Apache access-log analyzer flagging high-rate IPs and `4xx`/`5xx` error spikes. |
 | **[jsonfmt-c](https://github.com/mustafa-z3hir/jsonfmt-c)** | `C11` `Makefile` `CLI` | Streaming zero-dependency C11 JSON pretty-printer, minifier, and structural validator for Unix pipes. |
+| **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Zero-dependency Ruby cron expression parser and upcoming schedule previewer. |
+| **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Password entropy auditor and `SecureRandom` passphrase generator. |
+| **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Lightweight Dart library & CLI for Unicode and Turkish-aware URL slugification. |
 
 <details>
 <summary><b>🎮 More Projects — Games, Cybersecurity & Web Apps (Click to expand)</b></summary>
