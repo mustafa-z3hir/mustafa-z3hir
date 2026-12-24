@@ -94,7 +94,7 @@ const developer = {
 
 <div align="center">
 
-<img src="./assets/languages.svg" alt="Top Languages" width="88%" />
+<img src="./assets/languages.svg?v=2" alt="Top Languages" width="88%" />
 
 <br /><br />
 
