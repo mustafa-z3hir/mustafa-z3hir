@@ -46,7 +46,7 @@ const gelistirici = {
   kullaniciAdi: "mustafa-z3hir",
   konum: "İstanbul, Türkiye",
   rol: "Full-Stack Geliştirici & Sistem / Otomasyon Uzmanı",
-  diller: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
+  diller: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart", "Swift", "Elixir", "Zig"],
   odakAlanlari: [
     "Full-Stack Web Uygulamaları (Next.js, React, Node.js, PHP)",
     "Yapay Zeka İş Akışları, Çoklu LLM Ajanları & Video Otomasyonu",
@@ -70,7 +70,7 @@ const gelistirici = {
 
 **Programlama Dilleri**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Programlama Dilleri" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,swift,elixir,zig,html,css&perline=10" alt="Programlama Dilleri" />
 
 <br /><br />
 
@@ -120,6 +120,9 @@ const gelistirici = {
 | **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Sıfır bağımlılıklı Ruby cron ifadesi ayrıştırıcı ve sonraki çalışma zamanı önizleyici. |
 | **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Şifre entropisi denetleyici ve `SecureRandom` parola üretici. |
 | **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Türkçe ve Unicode destekli hafif Dart SEO URL slug kütüphanesi ve CLI aracı. |
+| **[jwtpeek-swift](https://github.com/mustafa-z3hir/jwtpeek-swift)** | `Swift` `JWT` `Security` | Çevrimdışı JWT header/payload çözücü ve geçerlilik süresi denetleyici Swift CLI aracı. |
+| **[httpbench-ex](https://github.com/mustafa-z3hir/httpbench-ex)** | `Elixir` `BEAM` `DevOps` | Eşzamanlı HTTP gecikme, `req/s` ve `p95` performans ölçüm aracı. |
+| **[hashsum-zig](https://github.com/mustafa-z3hir/hashsum-zig)** | `Zig` `Crypto` `CLI` | Akış tabanlı hızlı SHA-256 ve BLAKE3 kriptografik dosya doğrulama aracı. |
 
 <details>
 <summary><b>🎮 Diğer Projeler — Oyunlar, Siber Güvenlik & Web Uygulamaları (Açmak için tıklayın)</b></summary>
