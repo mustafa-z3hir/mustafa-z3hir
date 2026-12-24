@@ -41,7 +41,7 @@ const entwickler = {
   handle: "mustafa-z3hir",
   standort: "Istanbul, Türkei",
   rolle: "Full-Stack Entwickler & System- / Automatisierungs-Ingenieur",
-  sprachen: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
+  sprachen: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart", "Swift", "Elixir", "Zig"],
   fokus: [
     "Full-Stack Web-Apps (Next.js, React, Node.js, PHP)",
     "KI-Workflows, Multi-LLM-Agenten & Video-Automatisierung",
@@ -61,7 +61,7 @@ const entwickler = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,swift,elixir,zig,html,css&perline=10" alt="Languages" />
 
 <br /><br />
 
@@ -93,6 +93,9 @@ const entwickler = {
 | **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Abhängigkeitsfreier Ruby-Cron-Parser und Zeitplan-Vorschau-CLI. |
 | **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Passwort-Entropie-Prüfer und `SecureRandom`-Passphrasen-Generator. |
 | **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Leichtgewichtige Dart-Bibliothek & CLI für Unicode-URL-Slugs. |
+| **[jwtpeek-swift](https://github.com/mustafa-z3hir/jwtpeek-swift)** | `Swift` `JWT` `Security` | Offline-Swift-CLI zum Dekodieren von JWT-Headern, Payloads und Ablaufzeiten. |
+| **[httpbench-ex](https://github.com/mustafa-z3hir/httpbench-ex)** | `Elixir` `BEAM` `DevOps` | Paralleler HTTP-Latenz- und Durchsatz-Benchmarker mit p95-Metriken. |
+| **[hashsum-zig](https://github.com/mustafa-z3hir/hashsum-zig)** | `Zig` `Crypto` `CLI` | Schnelles Streaming-Tool für SHA-256- und BLAKE3-Datei-Prüfsummen. |
 
 ---
 
