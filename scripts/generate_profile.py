@@ -55,7 +55,7 @@ try:
             langs = api(r["languages_url"].replace("https://api.github.com", ""))
             for k,v in langs.items(): languages[k] = languages.get(k, 0) + v
         except Exception: pass
-    top = sorted(languages.items(), key=lambda x:x[1], reverse=True)[:6]
+    top = sorted(languages.items(), key=lambda x:x[1], reverse=True)
 
     q = '''query($login:String!){ user(login:$login){ contributionsCollection { totalCommitContributions totalIssueContributions totalPullRequestContributions totalPullRequestReviewContributions contributionCalendar { totalContributions weeks { contributionDays { contributionCount date } } } } } }'''
     gql = graphql(q, {"login": USER})
@@ -76,7 +76,18 @@ try:
         elif current: break
 
     write("stats.svg", card("GitHub Statistics", [("Public repositories", public_repos),("Followers", followers),("Stars collected", stars),("Forks", forks),("Contributions (1 year)", total),("Commits", commits),("Pull requests", prs),("Issues", issues)], height=330))
-    write("languages.svg", card("Top Languages", [(k, f"{v:,} bytes") for k,v in top] or [("No data", "Yet")], height=300))
+    items = [(k, f"{v:,} bytes") for k, v in top] or [("No data", "Yet")]
+    col_rows = (len(items) + 1) // 2
+    lang_h = max(180, 105 + col_rows * 32 + 24)
+    lang_cells = []
+    for idx, (lk, lv) in enumerate(items):
+        col = idx % 2
+        row = idx // 2
+        x_name = 55 if col == 0 else 530
+        x_val = 270 if col == 0 else 745
+        y_pos = 105 + row * 32
+        lang_cells.append(f'<text x="{x_name}" y="{y_pos}" class="muted">{esc(lk)}</text><text x="{x_val}" y="{y_pos}" class="value">{esc(lv)}</text>')
+    write("languages.svg", f'<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{lang_h}" viewBox="0 0 1000 {lang_h}"><defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0d1b2a"/><stop offset="1" stop-color="#122b45"/></linearGradient></defs><rect width="100%" height="100%" rx="24" fill="url(#g)" stroke="#1f4968"/><text x="55" y="52" class="title">All Languages ({len(items)})</text>{"".join(lang_cells)}<style>.title{{font:700 24px Arial;fill:#eaf6ff}}.muted{{font:600 17px Arial;fill:#9ec5de}}.value{{font:700 17px Arial;fill:#62e6ff}}</style></svg>')
     write("streak.svg", card("Contribution Streak", [("Current streak", f"{current} days"),("Best streak", f"{best} days"),("Total contributions", total)]))
     recent = days[-14:] if days else []
     bars = "".join(f'<rect x="{45+i*62}" y="110" width="40" height="{25+min(d.get("contributionCount",0),10)*7}" rx="8" fill="#16c7e8" opacity="{0.25+min(d.get("contributionCount",0),10)*0.07:.2f}"/><text x="{45+i*62}" y="165" class="muted">{esc(d.get("date","")[-5:])}</text>' for i,d in enumerate(recent))
