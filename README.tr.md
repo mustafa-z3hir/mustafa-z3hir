@@ -1,6 +1,9 @@
 <div align="right">
-  <a href="https://github.com/mustafa-z3hir"><img src="https://img.shields.io/badge/EN-ENGLISH-1E293B?style=for-the-badge&labelColor=030712" alt="English" /></a>
-  <a href="https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.tr.md"><img src="https://img.shields.io/badge/TR-AKT%C4%B0F-00D9FF?style=for-the-badge&labelColor=030712" alt="Türkçe" /></a>
+<details>
+<summary>🌐 <b>Dil: Türkçe</b></summary>
+<br />
+• [🇬🇧 English](https://github.com/mustafa-z3hir) &nbsp;|&nbsp; • **🇹🇷 Türkçe** ✓ &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • [🇫🇷 Français](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.fr.md)
+</details>
 </div>
 
 <div align="center">
