@@ -2,7 +2,8 @@
 <details>
 <summary>🌐 <b>Language: English</b></summary>
 <br />
-• **🇬🇧 English** ✓ &nbsp;|&nbsp; • [🇹🇷 Türkçe](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.tr.md) &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • [🇫🇷 Français](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.fr.md)
+• **🇬🇧 English** ✓ &nbsp;|&nbsp; • [🇹🇷 Türkçe](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.tr.md) &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • [🇫🇷 Français](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.fr.md)<br />
+<sub><i>Note: Individual repositories are documented in English and Turkish.</i></sub>
 </details>
 </div>
 
