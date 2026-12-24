@@ -2,7 +2,8 @@
 <details>
 <summary>🌐 <b>Dil: Türkçe</b></summary>
 <br />
-• [🇬🇧 English](https://github.com/mustafa-z3hir) &nbsp;|&nbsp; • **🇹🇷 Türkçe** ✓ &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • [🇫🇷 Français](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.fr.md)
+• [🇬🇧 English](https://github.com/mustafa-z3hir) &nbsp;|&nbsp; • **🇹🇷 Türkçe** ✓ &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • [🇫🇷 Français](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.fr.md)<br />
+<sub><i>Not: Repoların kendi dokümantasyonları yalnızca İngilizce ve Türkçe dillerindedir.</i></sub>
 </details>
 </div>
 
