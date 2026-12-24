@@ -46,7 +46,7 @@ const developer = {
   handle: "mustafa-z3hir",
   location: "Istanbul, Turkey",
   role: "Full-Stack Developer & Systems / Automation Builder",
-  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
+  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart", "Swift", "Elixir", "Zig"],
   focus: [
     "Full-Stack Web Apps (Next.js, React, Node.js, PHP)",
     "AI Workflows, Multi-LLM Agents & Video Automation",
@@ -70,7 +70,7 @@ const developer = {
 
 **Languages**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,swift,elixir,zig,html,css&perline=10" alt="Languages" />
 
 <br /><br />
 
@@ -120,6 +120,9 @@ const developer = {
 | **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Zero-dependency Ruby cron expression parser and upcoming schedule previewer. |
 | **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Password entropy auditor and `SecureRandom` passphrase generator. |
 | **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Lightweight Dart library & CLI for Unicode and Turkish-aware URL slugification. |
+| **[jwtpeek-swift](https://github.com/mustafa-z3hir/jwtpeek-swift)** | `Swift` `JWT` `Security` | Offline Swift CLI for decoding JWT headers, payloads, and checking token expiration. |
+| **[httpbench-ex](https://github.com/mustafa-z3hir/httpbench-ex)** | `Elixir` `BEAM` `DevOps` | Concurrent HTTP endpoint latency & throughput benchmarker with p95 stats. |
+| **[hashsum-zig](https://github.com/mustafa-z3hir/hashsum-zig)** | `Zig` `Crypto` `CLI` | Fast streaming SHA-256 and BLAKE3 cryptographic file checksum tool. |
 
 <details>
 <summary><b>🎮 More Projects — Games, Cybersecurity & Web Apps (Click to expand)</b></summary>
