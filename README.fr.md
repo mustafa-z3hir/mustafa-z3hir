@@ -2,7 +2,8 @@
 <details>
 <summary>🌐 <b>Langue : Français</b></summary>
 <br />
-• [🇬🇧 English](https://github.com/mustafa-z3hir) &nbsp;|&nbsp; • [🇹🇷 Türkçe](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.tr.md) &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • **🇫🇷 Français** ✓
+• [🇬🇧 English](https://github.com/mustafa-z3hir) &nbsp;|&nbsp; • [🇹🇷 Türkçe](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.tr.md) &nbsp;|&nbsp; • [🇩🇪 Deutsch](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.de.md) &nbsp;|&nbsp; • [🇪🇸 Español](https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.es.md) &nbsp;|&nbsp; • **🇫🇷 Français** ✓<br />
+<sub><i>Remarque : Les dépôts individuels sont documentés en anglais et en turc.</i></sub>
 </details>
 </div>
 
