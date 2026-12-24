@@ -41,7 +41,7 @@ const desarrollador = {
   usuario: "mustafa-z3hir",
   ubicacion: "Estambul, Turquía",
   rol: "Desarrollador Full-Stack y Sistemas / Automatización",
-  lenguajes: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
+  lenguajes: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart", "Swift", "Elixir", "Zig"],
   enfoque: [
     "Aplicaciones Web Full-Stack (Next.js, React, Node.js, PHP)",
     "Flujos de IA, Agentes Multi-LLM y Automatización de Video",
@@ -61,7 +61,7 @@ const desarrollador = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,swift,elixir,zig,html,css&perline=10" alt="Languages" />
 
 <br /><br />
 
@@ -93,6 +93,9 @@ const desarrollador = {
 | **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Analizador de expresiones cron y vista previa de horarios en Ruby sin dependencias. |
 | **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Auditor de entropía de contraseñas y generador `SecureRandom` en Java. |
 | **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Librería y CLI ligera en Dart para slugs URL Unicode y SEO. |
+| **[jwtpeek-swift](https://github.com/mustafa-z3hir/jwtpeek-swift)** | `Swift` `JWT` `Security` | CLI offline en Swift para decodificar cabeceras, payloads y expiración JWT. |
+| **[httpbench-ex](https://github.com/mustafa-z3hir/httpbench-ex)** | `Elixir` `BEAM` `DevOps` | Benchmarker concurrente de latencia y rendimiento HTTP con métricas p95. |
+| **[hashsum-zig](https://github.com/mustafa-z3hir/hashsum-zig)** | `Zig` `Crypto` `CLI` | Herramienta rápida en Zig para sumas de verificación SHA-256 y BLAKE3. |
 
 ---
 
