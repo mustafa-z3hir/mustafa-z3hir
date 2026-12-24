@@ -46,7 +46,7 @@ const gelistirici = {
   kullaniciAdi: "mustafa-z3hir",
   konum: "İstanbul, Türkiye",
   rol: "Full-Stack Geliştirici & Sistem / Otomasyon Uzmanı",
-  diller: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C"],
+  diller: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
   odakAlanlari: [
     "Full-Stack Web Uygulamaları (Next.js, React, Node.js, PHP)",
     "Yapay Zeka İş Akışları, Çoklu LLM Ajanları & Video Otomasyonu",
@@ -70,7 +70,7 @@ const gelistirici = {
 
 **Programlama Dilleri**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,html,css&perline=13" alt="Programlama Dilleri" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Programlama Dilleri" />
 
 <br /><br />
 
@@ -117,6 +117,9 @@ const gelistirici = {
 | **[portpulse-go](https://github.com/mustafa-z3hir/portpulse-go)** | `Go` `Networking` `DevOps` | JSON çıktılı eşzamanlı TCP port tarayıcı ve HTTP gecikme/sağlık monitörü. |
 | **[netwatch-cpp](https://github.com/mustafa-z3hir/netwatch-cpp)** | `C++17` `CMake` `Security` | Nginx/Apache erişim loglarında yüksek trafik ve `4xx`/`5xx` anomali tespit eden C++17 analiz aracı. |
 | **[jsonfmt-c](https://github.com/mustafa-z3hir/jsonfmt-c)** | `C11` `Makefile` `CLI` | Unix boru hatları (stdin/stdout) için akış tabanlı hızlı C11 JSON formatlayıcı, küçültücü ve doğrulayıcı. |
+| **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Sıfır bağımlılıklı Ruby cron ifadesi ayrıştırıcı ve sonraki çalışma zamanı önizleyici. |
+| **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Şifre entropisi denetleyici ve `SecureRandom` parola üretici. |
+| **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Türkçe ve Unicode destekli hafif Dart SEO URL slug kütüphanesi ve CLI aracı. |
 
 <details>
 <summary><b>🎮 Diğer Projeler — Oyunlar, Siber Güvenlik & Web Uygulamaları (Açmak için tıklayın)</b></summary>
