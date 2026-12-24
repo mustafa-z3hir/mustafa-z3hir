@@ -6,7 +6,7 @@
 <br />
 
 <!-- ANIMATED TYPING INTRO -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=63E6FF&center=true&vCenter=true&width=680&height=46&lines=Full-Stack+Web+%26+Desktop+Developer;Building+AI-Powered+Apps+%26+Automation+Pipelines;TypeScript+%E2%80%A2+Python+%E2%80%A2+Go+%E2%80%A2+PHP+%E2%80%A2+Next.js+%E2%80%A2+React;Hardware+%26+Systems+Integration+(PDKS+%2F+IoT+%2F+MCP)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=63E6FF&center=true&vCenter=true&width=700&height=46&lines=Full-Stack+Web+%26+Desktop+Developer;Building+AI-Powered+Apps+%26+Automation+Pipelines;TypeScript+%E2%80%A2+Python+%E2%80%A2+C%23+%E2%80%A2+Kotlin+%E2%80%A2+Go+%E2%80%A2+PHP+%E2%80%A2+Rust;Hardware+%26+Systems+Integration+(PDKS+%2F+Android+%2F+MCP)" alt="Typing SVG" />
 
 <br />
 
@@ -36,17 +36,18 @@ const developer = {
   handle: "mustafa-z3hir",
   location: "Istanbul, Turkey",
   role: "Full-Stack Developer & Systems / Automation Builder",
+  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust"],
   focus: [
     "Full-Stack Web Apps (Next.js, React, Node.js, PHP)",
     "AI Workflows, Multi-LLM Agents & Video Automation",
-    "Desktop & Cross-Device Apps (Electron, Python, Go, Android)",
+    "Desktop & Cross-Device Apps (Electron, C#, Kotlin, Python, Go)",
     "Hardware Sync, Access Control (ZKTeco/PDKS) & Cybersecurity Labs"
   ],
   currentlyExploring: ["Agentic Workflows", "MCP Servers", "Distributed Systems"]
 };
 ```
 
-- 💻 I build end-to-end products — from responsive frontends and admin dashboards to Prisma/SQL backends, Docker deployments, and native desktop utilities.
+- 💻 I build end-to-end products — from responsive frontends and admin dashboards to Prisma/SQL backends, Docker deployments, and native desktop/mobile utilities.
 - 🤖 Passionate about practical **AI automation**, multi-agent tooling, and clean developer UX.
 - 🔐 Experienced in IT infrastructure, network/access-control hardware integrations, and interactive cybersecurity awareness labs.
 - 🌱 Always shipping, refining architecture, and turning ideas into working software.
@@ -57,15 +58,21 @@ const developer = {
 
 <div align="center">
 
-**Languages & Frameworks**
+**Languages**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,php,html,css,react,nextjs,tailwind,bootstrap,nodejs,express,flask,electron&perline=8" alt="Languages and Frameworks" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,html,css&perline=11" alt="Languages" />
 
 <br /><br />
 
-**Databases, DevOps & Systems**
+**Frameworks & Libraries**
 <br />
-<img src="https://skillicons.dev/icons?i=prisma,postgres,mysql,sqlite,firebase,docker,git,github,linux,vscode,vite&perline=11" alt="Databases and DevOps" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,nodejs,express,flask,electron,dotnet&perline=10" alt="Frameworks" />
+
+<br /><br />
+
+**Databases, DevOps & Platforms**
+<br />
+<img src="https://skillicons.dev/icons?i=prisma,postgres,mysql,sqlite,firebase,docker,git,github,linux,androidstudio,vite,vscode&perline=12" alt="Databases and DevOps" />
 
 </div>
 
@@ -73,20 +80,43 @@ const developer = {
 
 ## 🚀 Featured Projects
 
+### 🌐 Full-Stack & Systems
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | **[AniVerse](https://github.com/mustafa-z3hir/aniverse)** | `TypeScript` `Next.js` `Prisma` `Docker` | Full-stack anime community & tracking platform with auth, social features, gamification, and Docker Compose setup. |
-| **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `Next.js` `TypeScript` `Prisma` `Docker` | Multi-tenant B2B compliance, RBAC audit-mode, and assurance platform with automated architecture tests. |
-| **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `Android` `Desktop` `Protocol` | Cross-device Android & Desktop synchronization bridge and custom protocol tooling. |
+| **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `TypeScript` `Next.js` `Prisma` `Docker` | Multi-tenant B2B compliance, RBAC audit-mode, and assurance platform with automated architecture tests. |
+| **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `C#` `Kotlin` `Android` | Cross-device Android & Desktop synchronization bridge and custom protocol suite. |
 | **[Vega Dijital Site](https://github.com/mustafa-z3hir/vega-dijital-site)** | `PHP` `MySQL` `Bootstrap 5` | Full-stack corporate portal with visitor/click analytics, contact workflow, IP ban security, and maintenance mode admin panel. |
+| **[KDE Desktop MCP](https://github.com/mustafa-z3hir/kde-desktop-mcp)** | `Rust` `Wayland` `MCP` | Screenshot-free desktop control MCP server for KDE Plasma (AT-SPI, uinput, KWin scripting, per-app allowlist). |
+| **[PDKS & ZKTeco Sync](https://github.com/mustafa-z3hir/pdks-zkteco-sync)** | `Node.js` `Python` `pyzk` | Dual Node.js & Python clients for syncing personnel and attendance logs from ZKTeco biometric devices. |
+
+### 🤖 AI, Automation & Desktop
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
 | **[Agent Office](https://github.com/mustafa-z3hir/agent-office)** | `Node.js` `Canvas` `SSE` | Live pixel-art virtual office dashboard visualizing multi-agent activity in real time. |
 | **[AI Video Factory](https://github.com/mustafa-z3hir/ai-video-factory)** | `Python` `Automation` `Media` | End-to-end automated Python content pipeline for media fetching, ambient audio, and video assembly. |
 | **[Z3Motion AI](https://github.com/mustafa-z3hir/z3motion-ai)** | `Electron` `React` `TypeScript` `Vite` | Modern desktop application combining interactive motion controls and clean UI. |
-| **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `Vanilla JS` `SVG` `HTML5` | Zero-dependency, drop-in animated vector mascot chatbot widget embeddable on any site with one `<script>` tag. |
-| **[PDKS & ZKTeco Sync](https://github.com/mustafa-z3hir/pdks-zkteco-sync)** | `Node.js` `Python` `pyzk` | Dual Node.js & Python clients for syncing personnel and attendance logs from ZKTeco biometric devices. |
+| **[Bozkurt AI](https://github.com/mustafa-z3hir/bozkurt-ai)** | `Python` `Flask` `Groq` `Gemini` | Multi-LLM web chat and image generation app with live web search integration. |
+| **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `JavaScript` `SVG` `HTML5` | Zero-dependency, drop-in animated vector mascot chatbot widget embeddable on any site with one `<script>` tag. |
+| **[CV Screener](https://github.com/mustafa-z3hir/cv-screener)** | `Python` `Desktop` `NLP` | Local PDF/DOCX CV parser and candidate screening desktop tool with parser tests and build scripts. |
+
+<details>
+<summary><b>🎮 More Projects — Games, Cybersecurity & Web Apps (Click to expand)</b></summary>
+
+<br />
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
 | **[WatchHaven](https://github.com/mustafa-z3hir/watchhaven)** | `JavaScript` `Firebase` `CSS3` | Modular anime streaming, community chat, live broadcast, clip editor, and admin dashboard web app. |
 | **[Warline Sniper](https://github.com/mustafa-z3hir/warline-sniper)** | `Node.js` `HTML5 Canvas` | Browser-based tactical sniper action game with custom game loop and Node.js server. |
+| **[RobRun Roblox](https://github.com/mustafa-z3hir/robrun-roblox)** | `Luau` `Python` | Automated Roblox map generator (`build_rbxlx.py`) and Luau gameplay scripts. |
 | **[Go WinAPI Cyber Sim](https://github.com/mustafa-z3hir/go-winapi-cyber-sim)** | `Go` `Windows API` | Transparent, non-destructive Windows GDI cybersecurity awareness simulator for educational workshops. |
+| **[Siber Güvenlik Eğitim Demoları](https://github.com/mustafa-z3hir/siber-guvenlik-egitim-demolari)** | `HTML5` `JavaScript` | Interactive Phishing Quiz, USB security demo, live-coding mini site, and workshop guides. |
+| **[LogiTrack Mini](https://github.com/mustafa-z3hir/logitrack-mini)** | `React` `Redux` | Product catalog, category filtering, and shopping cart e-commerce web app. |
+| **[Portfolyo](https://github.com/mustafa-z3hir/portfolyo)** | `React` `Tailwind CSS` | Interactive terminal and animated personal developer portfolio. |
+| **[Yazılım Alıştırmaları](https://github.com/mustafa-z3hir/yazilim-alistirmalari)** | `Python` `JavaScript` `HTML5` | Curated coding exercises covering Python OOP/JSON, modern ES6+ JS, and semantic CSS Grid layouts. |
+
+</details>
 
 ---
 
@@ -94,7 +124,7 @@ const developer = {
 
 <div align="center">
 
-<img src="./assets/all-languages.svg" alt="Top Languages" width="88%" />
+<img src="./assets/all-languages.svg" alt="All Languages" width="88%" />
 
 <br /><br />
 
