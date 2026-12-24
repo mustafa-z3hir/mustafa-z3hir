@@ -1,3 +1,8 @@
+<div align="right">
+  <a href="https://github.com/mustafa-z3hir"><img src="https://img.shields.io/badge/EN-ACTIVE-00D9FF?style=for-the-badge&labelColor=030712" alt="English" /></a>
+  <a href="https://github.com/mustafa-z3hir/mustafa-z3hir/blob/main/README.tr.md"><img src="https://img.shields.io/badge/TR-T%C3%9CRK%C3%87E-1E293B?style=for-the-badge&labelColor=030712" alt="Türkçe" /></a>
+</div>
+
 <div align="center">
 
 <!-- SELF-HOSTED CYBER HEADER BANNER -->
@@ -6,7 +11,7 @@
 <br />
 
 <!-- ANIMATED TYPING INTRO -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=63E6FF&center=true&vCenter=true&width=700&height=46&lines=Full-Stack+Web+%26+Desktop+Developer;Building+AI-Powered+Apps+%26+Automation+Pipelines;TypeScript+%E2%80%A2+Python+%E2%80%A2+C%23+%E2%80%A2+Kotlin+%E2%80%A2+Go+%E2%80%A2+PHP+%E2%80%A2+Rust;Hardware+%26+Systems+Integration+(PDKS+%2F+Android+%2F+MCP)" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=63E6FF&center=true&vCenter=true&width=700&height=46&lines=Full-Stack+Web+%26+Desktop+Developer;Building+AI-Powered+Apps+%26+Automation+Pipelines;TypeScript+%E2%80%A2+Python+%E2%80%A2+C%23+%E2%80%A2+Kotlin+%E2%80%A2+Go+%E2%80%A2+Rust+%E2%80%A2+C%2B%2B+%E2%80%A2+C;Hardware+%26+Systems+Integration+(PDKS+%2F+Android+%2F+MCP)" alt="Typing SVG" />
 
 <br />
 
@@ -36,18 +41,18 @@ const developer = {
   handle: "mustafa-z3hir",
   location: "Istanbul, Turkey",
   role: "Full-Stack Developer & Systems / Automation Builder",
-  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++"],
+  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C"],
   focus: [
     "Full-Stack Web Apps (Next.js, React, Node.js, PHP)",
     "AI Workflows, Multi-LLM Agents & Video Automation",
     "Desktop & Cross-Device Apps (Electron, C#, Kotlin, Python, Go)",
-    "Hardware Sync, Access Control (ZKTeco/PDKS) & Cybersecurity Labs"
+    "CLI Tools, Hardware Sync (ZKTeco/PDKS) & Cybersecurity Labs"
   ],
   currentlyExploring: ["Agentic Workflows", "MCP Servers", "Distributed Systems"]
 };
 ```
 
-- 💻 I build end-to-end products — from responsive frontends and admin dashboards to Prisma/SQL backends, Docker deployments, and native desktop/mobile utilities.
+- 💻 I build end-to-end products — from responsive frontends and admin dashboards to Prisma/SQL backends, Docker deployments, and native desktop/CLI utilities.
 - 🤖 Passionate about practical **AI automation**, multi-agent tooling, and clean developer UX.
 - 🔐 Experienced in IT infrastructure, network/access-control hardware integrations, and interactive cybersecurity awareness labs.
 - 🌱 Always shipping, refining architecture, and turning ideas into working software.
@@ -60,7 +65,7 @@ const developer = {
 
 **Languages**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,html,css&perline=12" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,html,css&perline=13" alt="Languages" />
 
 <br /><br />
 
@@ -106,6 +111,7 @@ const developer = {
 | **[envguard-rs](https://github.com/mustafa-z3hir/envguard-rs)** | `Rust` `DevSecOps` `CLI` | Fast, zero-dependency CLI scanner that detects exposed API keys, PEM secrets, and `.env` leaks before `git push`. |
 | **[portpulse-go](https://github.com/mustafa-z3hir/portpulse-go)** | `Go` `Networking` `DevOps` | Concurrent TCP port scanner and HTTP endpoint latency/health monitor with JSON output. |
 | **[netwatch-cpp](https://github.com/mustafa-z3hir/netwatch-cpp)** | `C++17` `CMake` `Security` | Cross-platform Nginx/Apache access-log analyzer flagging high-rate IPs and `4xx`/`5xx` error spikes. |
+| **[jsonfmt-c](https://github.com/mustafa-z3hir/jsonfmt-c)** | `C11` `Makefile` `CLI` | Streaming zero-dependency C11 JSON pretty-printer, minifier, and structural validator for Unix pipes. |
 
 <details>
 <summary><b>🎮 More Projects — Games, Cybersecurity & Web Apps (Click to expand)</b></summary>
