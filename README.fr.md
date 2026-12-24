@@ -41,7 +41,7 @@ const developpeur = {
   pseudo: "mustafa-z3hir",
   localisation: "Istanbul, Turquie",
   role: "Développeur Full-Stack & Systèmes / Automatisation",
-  langages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart"],
+  langages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++", "C", "Java", "Ruby", "Dart", "Swift", "Elixir", "Zig"],
   domaines: [
     "Applications Web Full-Stack (Next.js, React, Node.js, PHP)",
     "Workflows IA, Agents Multi-LLM & Automatisation Vidéo",
@@ -61,7 +61,7 @@ const developpeur = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,html,css&perline=8" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,c,java,ruby,dart,swift,elixir,zig,html,css&perline=10" alt="Languages" />
 
 <br /><br />
 
@@ -93,6 +93,9 @@ const developpeur = {
 | **[cronwatch-rb](https://github.com/mustafa-z3hir/cronwatch-rb)** | `Ruby` `DevOps` `CLI` | Parseur d'expressions cron et aperçu de planification en Ruby sans dépendance. |
 | **[passaudit-java](https://github.com/mustafa-z3hir/passaudit-java)** | `Java` `Security` `CLI` | Auditeur d'entropie de mots de passe et générateur `SecureRandom` en Java. |
 | **[slugify-dart](https://github.com/mustafa-z3hir/slugify-dart)** | `Dart` `Flutter` `SEO` | Bibliothèque et CLI légère en Dart pour slugs URL Unicode et SEO. |
+| **[jwtpeek-swift](https://github.com/mustafa-z3hir/jwtpeek-swift)** | `Swift` `JWT` `Security` | CLI hors-ligne en Swift pour décoder les en-têtes, payloads et expirations JWT. |
+| **[httpbench-ex](https://github.com/mustafa-z3hir/httpbench-ex)** | `Elixir` `BEAM` `DevOps` | Benchmarker HTTP concurrent mesurant la latence p95 et le débit sur BEAM. |
+| **[hashsum-zig](https://github.com/mustafa-z3hir/hashsum-zig)** | `Zig` `Crypto` `CLI` | Outil rapide en Zig calculant les empreintes SHA-256 et BLAKE3 en streaming. |
 
 ---
 
