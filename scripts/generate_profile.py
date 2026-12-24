@@ -76,7 +76,7 @@ try:
         elif current: break
 
     write("stats.svg", card("GitHub Statistics", [("Public repositories", public_repos),("Followers", followers),("Stars collected", stars),("Forks", forks),("Contributions (1 year)", total),("Commits", commits),("Pull requests", prs),("Issues", issues)], height=330))
-    write("languages.svg", card("Top Languages", [(k, f"{v:,} bytes") for k,v in top] or [("No data", "Yet")], height=250))
+    write("languages.svg", card("Top Languages", [(k, f"{v:,} bytes") for k,v in top] or [("No data", "Yet")], height=300))
     write("streak.svg", card("Contribution Streak", [("Current streak", f"{current} days"),("Best streak", f"{best} days"),("Total contributions", total)]))
     recent = days[-14:] if days else []
     bars = "".join(f'<rect x="{45+i*62}" y="110" width="40" height="{25+min(d.get("contributionCount",0),10)*7}" rx="8" fill="#16c7e8" opacity="{0.25+min(d.get("contributionCount",0),10)*0.07:.2f}"/><text x="{45+i*62}" y="165" class="muted">{esc(d.get("date","")[-5:])}</text>' for i,d in enumerate(recent))
