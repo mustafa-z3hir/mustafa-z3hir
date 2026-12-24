@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- ANIMATED WAVING CYBER HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:030712,45:0C2348,100:1D4ED8&text=MUSTAFA%20I%C5%9EIK&fontSize=48&fontColor=63E6FF&fontAlignY=38&animation=fadeIn&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20AI%20%26%20AUTOMATION%20%E2%80%A2%20SYSTEMS&descAlignY=60&descSize=15&descColor=E2E8F0" width="100%" alt="Mustafa Işık banner" />
+<!-- SELF-HOSTED CYBER HEADER BANNER -->
+<img src="./assets/hero-banner.svg" width="100%" alt="Mustafa Işık banner" />
+
+<br />
 
 <!-- ANIMATED TYPING INTRO -->
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=63E6FF&center=true&vCenter=true&width=680&height=46&lines=Full-Stack+Web+%26+Desktop+Developer;Building+AI-Powered+Apps+%26+Automation+Pipelines;TypeScript+%E2%80%A2+Python+%E2%80%A2+Go+%E2%80%A2+PHP+%E2%80%A2+Next.js+%E2%80%A2+React;Hardware+%26+Systems+Integration+(PDKS+%2F+IoT+%2F+MCP)" alt="Typing SVG" />
@@ -88,19 +90,12 @@ const developer = {
 
 ---
 
-## 📊 GitHub Analytics & Activity
+## 📊 GitHub Activity & Languages
 
 <div align="center">
 
-<img src="https://github-metrics-incog.vercel.app/api?username=mustafa-z3hir&theme=github_dark&profile=false" alt="GitHub Metrics" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com?user=mustafa-z3hir&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mustafa-z3hir&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Activity Graph" />
+<img src="./assets/languages.svg" alt="Top Languages" width="48%" />
+<img src="https://streak-stats.demolab.com?user=mustafa-z3hir&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" width="48%" />
 
 </div>
 
