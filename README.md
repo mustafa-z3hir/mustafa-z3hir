@@ -36,7 +36,7 @@ const developer = {
   handle: "mustafa-z3hir",
   location: "Istanbul, Turkey",
   role: "Full-Stack Developer & Systems / Automation Builder",
-  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust"],
+  languages: ["TypeScript", "JavaScript", "Python", "C#", "Kotlin", "Go", "PHP", "Lua / Luau", "Rust", "C++"],
   focus: [
     "Full-Stack Web Apps (Next.js, React, Node.js, PHP)",
     "AI Workflows, Multi-LLM Agents & Video Automation",
@@ -60,7 +60,7 @@ const developer = {
 
 **Languages**
 <br />
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,html,css&perline=11" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,cs,kotlin,go,php,lua,rust,cpp,html,css&perline=12" alt="Languages" />
 
 <br /><br />
 
@@ -72,7 +72,7 @@ const developer = {
 
 **Databases, DevOps & Platforms**
 <br />
-<img src="https://skillicons.dev/icons?i=prisma,postgres,mysql,sqlite,firebase,docker,git,github,linux,androidstudio,vite,vscode&perline=12" alt="Databases and DevOps" />
+<img src="https://skillicons.dev/icons?i=prisma,postgres,mysql,sqlite,firebase,docker,git,github,linux,cmake,androidstudio,vite,vscode&perline=13" alt="Databases and DevOps" />
 
 </div>
 
@@ -99,6 +99,13 @@ const developer = {
 | **[Bozkurt AI](https://github.com/mustafa-z3hir/bozkurt-ai)** | `Python` `Flask` `Groq` `Gemini` | Multi-LLM web chat and image generation app with live web search integration. |
 | **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `JavaScript` `SVG` `HTML5` | Zero-dependency, drop-in animated vector mascot chatbot widget embeddable on any site with one `<script>` tag. |
 | **[CV Screener](https://github.com/mustafa-z3hir/cv-screener)** | `Python` `Desktop` `NLP` | Local PDF/DOCX CV parser and candidate screening desktop tool with parser tests and build scripts. |
+
+### ⚡ CLI, DevOps & Security Tools
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[envguard-rs](https://github.com/mustafa-z3hir/envguard-rs)** | `Rust` `DevSecOps` `CLI` | Fast, zero-dependency CLI scanner that detects exposed API keys, PEM secrets, and `.env` leaks before `git push`. |
+| **[portpulse-go](https://github.com/mustafa-z3hir/portpulse-go)** | `Go` `Networking` `DevOps` | Concurrent TCP port scanner and HTTP endpoint latency/health monitor with JSON output. |
+| **[netwatch-cpp](https://github.com/mustafa-z3hir/netwatch-cpp)** | `C++17` `CMake` `Security` | Cross-platform Nginx/Apache access-log analyzer flagging high-rate IPs and `4xx`/`5xx` error spikes. |
 
 <details>
 <summary><b>🎮 More Projects — Games, Cybersecurity & Web Apps (Click to expand)</b></summary>
