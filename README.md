@@ -118,7 +118,7 @@ const developer = {
 | **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `TypeScript` `Next.js` `Prisma` `Docker` | Multi-tenant B2B compliance, RBAC audit-mode, and assurance platform with automated architecture tests. |
 | **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `C#` `Kotlin` `Android` | Cross-device Android & Desktop synchronization bridge and custom protocol suite. |
 | **[Vega Dijital Site](https://github.com/mustafa-z3hir/vega-dijital-site)** | `PHP` `MySQL` `Bootstrap 5` | Full-stack corporate portal with visitor/click analytics, contact workflow, IP ban security, and maintenance mode admin panel. |
-| **[KDE Desktop MCP](https://github.com/mustafa-z3hir/kde-desktop-mcp)** | `Rust` `Wayland` `MCP` | Screenshot-free desktop control MCP server for KDE Plasma (AT-SPI, uinput, KWin scripting, per-app allowlist). |
+| **[win-desktop-mcp](https://github.com/mustafa-z3hir/win-desktop-mcp)** | `Python` `Win32 API` `MCP` | Allowlist-guarded Windows desktop automation MCP server (window control, Unicode typing, hotkeys, clipboard, dry-run). |
 | **[PDKS & ZKTeco Sync](https://github.com/mustafa-z3hir/pdks-zkteco-sync)** | `Node.js` `Python` `pyzk` | Dual Node.js & Python clients for syncing personnel and attendance logs from ZKTeco biometric devices. |
 
 ### 🤖 AI, Automation & Desktop
