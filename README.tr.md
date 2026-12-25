@@ -118,7 +118,7 @@ const gelistirici = {
 | **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `TypeScript` `Next.js` `Prisma` `Docker` | Çok kiracılı (multi-tenant) B2B mevzuat uyumu, RBAC denetim modu ve otomatik mimari testli SaaS platformu. |
 | **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `C#` `Kotlin` `Android` | Android ve masaüstü cihazlar arasında özel protokollü senkronizasyon köprüsü. |
 | **[Vega Dijital Site](https://github.com/mustafa-z3hir/vega-dijital-site)** | `PHP` `MySQL` `Bootstrap 5` | Ziyaretçi/tıklama analitiği, iletişim akışı, IP ban güvenliği ve bakım modu panelli kurumsal web sitesi. |
-| **[KDE Desktop MCP](https://github.com/mustafa-z3hir/kde-desktop-mcp)** | `Rust` `Wayland` `MCP` | KDE Plasma (Wayland) için ekran görüntüsü almadan çalışan masaüstü kontrol MCP sunucusu. |
+| **[win-desktop-mcp](https://github.com/mustafa-z3hir/win-desktop-mcp)** | `Python` `Win32 API` `MCP` | İzin listesi ve dry-run korumalı Windows masaüstü yönetim MCP sunucusu (pencere, Unicode yazma, kısayol, pano). |
 | **[PDKS & ZKTeco Sync](https://github.com/mustafa-z3hir/pdks-zkteco-sync)** | `Node.js` `Python` `pyzk` | ZKTeco biyometrik cihazlardan personel ve giriş-çıkış hareketlerini çeken Node.js ve Python istemcileri. |
 
 ### 🤖 Yapay Zeka, Otomasyon & Masaüstü
