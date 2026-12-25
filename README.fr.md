@@ -83,7 +83,7 @@ const developpeur = {
 | **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `TypeScript` `Next.js` `Prisma` `Docker` | Plateforme SaaS B2B multi-locataire de conformité et d'audit avec RBAC. |
 | **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `C#` `Kotlin` `Android` | Pont de synchronisation Android & Desktop avec protocole dédié. |
 | **[Vega Dijital Site](https://github.com/mustafa-z3hir/vega-dijital-site)** | `PHP` `MySQL` `Bootstrap 5` | Site vitrine d'entreprise avec analytique, gestion de formulaires, ban IP et panneau admin. |
-| **[KDE Desktop MCP](https://github.com/mustafa-z3hir/kde-desktop-mcp)** | `Rust` `Wayland` `MCP` | Serveur MCP de contrôle du bureau sans capture d'écran pour KDE Plasma (Wayland). |
+| **[win-desktop-mcp](https://github.com/mustafa-z3hir/win-desktop-mcp)** | `Python` `Win32 API` `MCP` | Serveur MCP de contrôle de bureau Windows avec liste blanche, saisie Unicode, raccourcis et mode dry-run. |
 | **[Agent Office](https://github.com/mustafa-z3hir/agent-office)** | `Node.js` `Canvas` `SSE` | Bureau virtuel pixel-art visualisant en direct l'activité de plusieurs agents. |
 | **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `JavaScript` `SVG` `HTML5` | Widget chatbot mascotte vectorielle animée intégrable en une seule ligne `<script>`. |
 | **[envguard-rs](https://github.com/mustafa-z3hir/envguard-rs)** | `Rust` `DevSecOps` `CLI` | Scanner CLI rapide sans dépendance détectant les clés API et fuites `.env` avant `git push`. |
