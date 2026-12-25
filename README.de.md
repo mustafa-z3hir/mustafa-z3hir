@@ -83,7 +83,7 @@ const entwickler = {
 | **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `TypeScript` `Next.js` `Prisma` `Docker` | Mandantenfähige B2B-Compliance- und Audit-Plattform mit RBAC und Architekturtests. |
 | **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `C#` `Kotlin` `Android` | Geräteübergreifende Android- & Desktop-Synchronisationsbrücke mit eigenem Protokoll. |
 | **[Vega Dijital Site](https://github.com/mustafa-z3hir/vega-dijital-site)** | `PHP` `MySQL` `Bootstrap 5` | Unternehmenswebsite mit Besucher-Analytik, Kontakt-Workflow, IP-Ban-Schutz und Admin-Panel. |
-| **[KDE Desktop MCP](https://github.com/mustafa-z3hir/kde-desktop-mcp)** | `Rust` `Wayland` `MCP` | Screenshot-freier Desktop-Steuerungs-MCP-Server für KDE Plasma (AT-SPI, uinput, KWin). |
+| **[win-desktop-mcp](https://github.com/mustafa-z3hir/win-desktop-mcp)** | `Python` `Win32 API` `MCP` | Windows-Desktop-Automatisierungs-MCP-Server mit App-Allowlist, Unicode-Eingabe, Hotkeys und Dry-Run. |
 | **[Agent Office](https://github.com/mustafa-z3hir/agent-office)** | `Node.js` `Canvas` `SSE` | Virtuelles Pixel-Art-Büro zur Live-Visualisierung von Multi-Agenten-Aktivitäten. |
 | **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `JavaScript` `SVG` `HTML5` | Einbettbares, animiertes Vektor-Maskottchen-Chatbot-Widget mit einer einzigen `<script>`-Zeile. |
 | **[envguard-rs](https://github.com/mustafa-z3hir/envguard-rs)** | `Rust` `DevSecOps` `CLI` | Schneller CLI-Scanner für geleakte API-Keys, PEM-Schlüssel und `.env`-Dateien vor `git push`. |
