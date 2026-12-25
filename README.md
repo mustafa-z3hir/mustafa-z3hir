@@ -107,7 +107,7 @@ const developer = {
 | **[AI Video Factory](https://github.com/mustafa-z3hir/ai-video-factory)** | `Python` `Automation` `Media` | End-to-end automated Python content pipeline for media fetching, ambient audio, and video assembly. |
 | **[Z3Motion AI](https://github.com/mustafa-z3hir/z3motion-ai)** | `Electron` `React` `TypeScript` `Vite` | Modern desktop application combining interactive motion controls and clean UI. |
 | **[Bozkurt AI](https://github.com/mustafa-z3hir/bozkurt-ai)** | `Python` `Flask` `Groq` `Gemini` | Multi-LLM web chat and image generation app with live web search integration. |
-| **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `JavaScript` `SVG` `HTML5` | Zero-dependency, drop-in animated vector mascot chatbot widget embeddable on any site with one `<script>` tag. |
+| **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** ([Live Demo](https://mustafa-z3hir.github.io/maskot-chatbot/)) | `JavaScript` `SVG` `HTML5` | Zero-dependency, drop-in animated vector mascot chatbot widget embeddable on any site with one `<script>` tag. |
 | **[CV Screener](https://github.com/mustafa-z3hir/cv-screener)** | `Python` `Desktop` `NLP` | Local PDF/DOCX CV parser and candidate screening desktop tool with parser tests and build scripts. |
 
 ### ⚡ CLI, DevOps & Security Tools
@@ -131,7 +131,7 @@ const developer = {
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[WatchHaven](https://github.com/mustafa-z3hir/watchhaven)** | `JavaScript` `Firebase` `CSS3` | Modular anime streaming, community chat, live broadcast, clip editor, and admin dashboard web app. |
+| **[WatchHaven](https://github.com/mustafa-z3hir/watchhaven)** ([Live Demo](https://mustafa-z3hir.github.io/watchhaven/)) | `JavaScript` `Firebase` `CSS3` | Modular anime streaming, community chat, live broadcast, clip editor, and admin dashboard web app. |
 | **[Warline Sniper](https://github.com/mustafa-z3hir/warline-sniper)** | `Node.js` `HTML5 Canvas` | Browser-based tactical sniper action game with custom game loop and Node.js server. |
 | **[RobRun Roblox](https://github.com/mustafa-z3hir/robrun-roblox)** | `Luau` `Python` | Automated Roblox map generator (`build_rbxlx.py`) and Luau gameplay scripts. |
 | **[Go WinAPI Cyber Sim](https://github.com/mustafa-z3hir/go-winapi-cyber-sim)** | `Go` `Windows API` | Transparent, non-destructive Windows GDI cybersecurity awareness simulator for educational workshops. |
