@@ -3,9 +3,15 @@ name: Update Profile Dashboard
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'assets/**'
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: update-profile-dashboard
+  cancel-in-progress: true
 
 permissions:
   contents: write
@@ -32,5 +38,6 @@ jobs:
             echo "No profile asset changes."
           else
             git commit -m "chore: update profile dashboard"
+            git pull --rebase origin main
             git push
           fi
