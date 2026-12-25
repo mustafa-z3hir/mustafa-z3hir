@@ -88,6 +88,27 @@ const gelistirici = {
 
 ---
 
+## 🌐 Canlı Demolar (Tarayıcıda Dene)
+
+<div align="center">
+
+<a href="https://mustafa-z3hir.github.io/vega-dijital-site/"><img src="https://img.shields.io/badge/LIVE-Vega%20Dijital%20Site-00D9FF?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Vega Dijital Live" /></a>
+<a href="https://mustafa-z3hir.github.io/maskot-chatbot/"><img src="https://img.shields.io/badge/LIVE-Maskot%20Chatbot-6366F1?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Maskot Chatbot Live" /></a>
+<a href="https://mustafa-z3hir.github.io/agent-office/"><img src="https://img.shields.io/badge/LIVE-Agent%20Office-10B981?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Agent Office Live" /></a>
+<a href="https://mustafa-z3hir.github.io/warline-sniper/"><img src="https://img.shields.io/badge/LIVE-Warline%20Sniper-F59E0B?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Warline Sniper Live" /></a>
+<a href="https://mustafa-z3hir.github.io/watchhaven/"><img src="https://img.shields.io/badge/LIVE-WatchHaven-8B5CF6?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="WatchHaven Live" /></a>
+<a href="https://mustafa-z3hir.github.io/siber-guvenlik-egitim-demolari/"><img src="https://img.shields.io/badge/LIVE-Cybersecurity%20Labs-EF4444?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Cybersecurity Labs Live" /></a>
+<a href="https://mustafa-z3hir.github.io/aniverse-tik-onay/"><img src="https://img.shields.io/badge/LIVE-AniVerse%20Verified-3B82F6?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="AniVerse Verified Live" /></a>
+<a href="https://mustafa-z3hir.github.io/todo-app/"><img src="https://img.shields.io/badge/LIVE-Todo%20App-06B6D4?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Todo App Live" /></a>
+<a href="https://mustafa-z3hir.github.io/landing-page/"><img src="https://img.shields.io/badge/LIVE-Landing%20Page-EC4899?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Landing Page Live" /></a>
+<a href="https://mustafa-z3hir.github.io/mustafa-portfolio-html/"><img src="https://img.shields.io/badge/LIVE-HTML%20Portfolio-14B8A6?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="HTML Portfolio Live" /></a>
+<a href="https://mustafa-z3hir.github.io/ataturk-10-kasim/"><img src="https://img.shields.io/badge/LIVE-10%20Kas%C4%B1m%20Memorial-DC2626?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="10 Kasim Live" /></a>
+<a href="https://mustafa-z3hir.github.io/yazilim-alistirmalari/"><img src="https://img.shields.io/badge/LIVE-HTML5%20Exercises-2563EB?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0F172A" alt="Exercises Live" /></a>
+
+</div>
+
+---
+
 ## 🚀 Öne Çıkan Projeler
 
 ### 🌐 Full-Stack & Sistemler
