@@ -83,7 +83,7 @@ const desarrollador = {
 | **[VERIPASS Tax Suite](https://github.com/mustafa-z3hir/veripass-tax-suite)** | `TypeScript` `Next.js` `Prisma` `Docker` | Plataforma SaaS B2B multi-tenant de cumplimiento normativo y auditoría con RBAC. |
 | **[SyncBridge](https://github.com/mustafa-z3hir/syncbridge)** | `C#` `Kotlin` `Android` | Puente de sincronización entre dispositivos Android y Escritorio con protocolo propio. |
 | **[Vega Dijital Site](https://github.com/mustafa-z3hir/vega-dijital-site)** | `PHP` `MySQL` `Bootstrap 5` | Sitio corporativo con analítica de visitas, formularios, bloqueo de IP y panel de administración. |
-| **[KDE Desktop MCP](https://github.com/mustafa-z3hir/kde-desktop-mcp)** | `Rust` `Wayland` `MCP` | Servidor MCP de control de escritorio sin capturas para KDE Plasma (Wayland). |
+| **[win-desktop-mcp](https://github.com/mustafa-z3hir/win-desktop-mcp)** | `Python` `Win32 API` `MCP` | Servidor MCP de automatización de escritorio Windows con lista blanca, escritura Unicode y modo dry-run. |
 | **[Agent Office](https://github.com/mustafa-z3hir/agent-office)** | `Node.js` `Canvas` `SSE` | Oficina virtual pixel-art que visualiza en tiempo real la actividad de múltiples agentes. |
 | **[Maskot Chatbot](https://github.com/mustafa-z3hir/maskot-chatbot)** | `JavaScript` `SVG` `HTML5` | Widget de chatbot con mascota vectorial animada integrable con una sola línea `<script>`. |
 | **[envguard-rs](https://github.com/mustafa-z3hir/envguard-rs)** | `Rust` `DevSecOps` `CLI` | Escáner CLI rápido sin dependencias para detectar claves API y archivos `.env` antes de `git push`. |
